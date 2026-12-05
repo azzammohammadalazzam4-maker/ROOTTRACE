@@ -1,0 +1,29 @@
+{
+  "name": "roottrace",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ROOTTRACE — local-first, offline project diagnostics: static analysis, dependency graph, runtime evidence, root-cause ranking, safe repairs and reports.",
+  "license": "MIT",
+  "bin": {
+    "roottrace": "bin/roottrace.mjs"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning bin/roottrace.mjs",
+    "serve": "node --disable-warning=ExperimentalWarning server/index.mjs",
+    "scan": "node --disable-warning=ExperimentalWarning bin/roottrace.mjs scan",
+    "doctor": "node --disable-warning=ExperimentalWarning bin/roottrace.mjs doctor",
+    "build:web": "npm --prefix apps/web run build",
+    "build:wasm": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-wasm.ps1",
+    "build:cli": "cargo build -p roottrace-cli --release",
+    "build:portable": "node scripts/build-portable.mjs",
+    "build:deploy": "node scripts/build-deploy.mjs",
+    "benchmark": "node scripts/benchmark.mjs",
+    "test": "node --disable-warning=ExperimentalWarning --test tests/ai.test.mjs tests/ai-provider.test.mjs tests/api.test.mjs tests/failures.test.mjs tests/integration.test.mjs tests/security.test.mjs",
+    "release": "node scripts/make-release.mjs"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "keywords": ["diagnostics", "static-analysis", "offline", "local-first", "dependency-graph", "rust", "wasm"]
+}

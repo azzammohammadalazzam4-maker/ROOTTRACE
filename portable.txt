@@ -1,0 +1,3 @@
+ROOTTRACE portable installation.
+Application data (SQLite, reports, audit logs) is stored in .\data next to this file.
+No dependency on %LOCALAPPDATA% or a system-wide Node installation.

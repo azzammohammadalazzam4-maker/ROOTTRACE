@@ -1,0 +1,20 @@
+[package]
+name = "roottrace-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "ROOTTRACE command-line launcher"
+
+[[bin]]
+name = "roottrace"
+path = "src/main.rs"
+
+# Intentionally dependency-free.
+#
+# The launcher only locates the bundled runtime and forwards its own argv to
+# `bin/roottrace.mjs`, so it needs nothing beyond `std`. Staying at zero
+# dependencies means it builds without pulling in the analysis core's build
+# scripts, which keeps the binary tiny and lets it compile in restricted
+# environments that block third-party build scripts.
+[dependencies]

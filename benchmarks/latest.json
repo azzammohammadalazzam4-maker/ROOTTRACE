@@ -1,0 +1,165 @@
+{
+  "product": "ROOTTRACE",
+  "generated_at": "2026-12-05T20:37:42.114Z",
+  "environment": {
+    "node": "v22.22.2",
+    "platform": "win32",
+    "arch": "x64"
+  },
+  "analysis_core": {
+    "bytes": 2357190,
+    "sha256": "032c9716a968713c371520bcd8ef15c90f0533d04fa545fe0bde7c7520bbe502"
+  },
+  "cases": [
+    {
+      "name": "sample-app",
+      "files": 5,
+      "findings": 5,
+      "hypotheses": 5,
+      "nodes": 12,
+      "edges": 16,
+      "duration_ms": 316.9,
+      "rss_delta_mb": 15.86,
+      "rss_mb": 61.97
+    },
+    {
+      "name": "failure/01-unresolved-import",
+      "files": 2,
+      "findings": 3,
+      "hypotheses": 3,
+      "nodes": 4,
+      "edges": 3,
+      "duration_ms": 316.21,
+      "rss_delta_mb": 15.99,
+      "rss_mb": 61.63
+    },
+    {
+      "name": "failure/02-circular-import",
+      "files": 3,
+      "findings": 3,
+      "hypotheses": 4,
+      "nodes": 4,
+      "edges": 5,
+      "duration_ms": 293.01,
+      "rss_delta_mb": 15.65,
+      "rss_mb": 61.23
+    },
+    {
+      "name": "failure/03-hardcoded-secret",
+      "files": 2,
+      "findings": 3,
+      "hypotheses": 3,
+      "nodes": 3,
+      "edges": 2,
+      "duration_ms": 336.46,
+      "rss_delta_mb": 15.51,
+      "rss_mb": 61.62
+    },
+    {
+      "name": "failure/04-dynamic-eval",
+      "files": 2,
+      "findings": 3,
+      "hypotheses": 3,
+      "nodes": 4,
+      "edges": 3,
+      "duration_ms": 357.08,
+      "rss_delta_mb": 15.6,
+      "rss_mb": 61.73
+    },
+    {
+      "name": "failure/05-python-bare-except",
+      "files": 1,
+      "findings": 1,
+      "hypotheses": 1,
+      "nodes": 2,
+      "edges": 1,
+      "duration_ms": 291.85,
+      "rss_delta_mb": 11.64,
+      "rss_mb": 57.88
+    },
+    {
+      "name": "failure/06-debugger-todo",
+      "files": 2,
+      "findings": 5,
+      "hypotheses": 3,
+      "nodes": 4,
+      "edges": 3,
+      "duration_ms": 340.67,
+      "rss_delta_mb": 15.84,
+      "rss_mb": 61.47
+    },
+    {
+      "name": "failure/07-insecure-http",
+      "files": 2,
+      "findings": 3,
+      "hypotheses": 3,
+      "nodes": 5,
+      "edges": 4,
+      "duration_ms": 308.67,
+      "rss_delta_mb": 15.46,
+      "rss_mb": 61.54
+    },
+    {
+      "name": "failure/08-sql-injection",
+      "files": 2,
+      "findings": 3,
+      "hypotheses": 3,
+      "nodes": 4,
+      "edges": 3,
+      "duration_ms": 259.8,
+      "rss_delta_mb": 15.79,
+      "rss_mb": 61.52
+    },
+    {
+      "name": "failure/09-weak-hash",
+      "files": 2,
+      "findings": 3,
+      "hypotheses": 3,
+      "nodes": 4,
+      "edges": 5,
+      "duration_ms": 308.64,
+      "rss_delta_mb": 15.87,
+      "rss_mb": 62.05
+    },
+    {
+      "name": "failure/10-invalid-config",
+      "files": 2,
+      "findings": 3,
+      "hypotheses": 3,
+      "nodes": 2,
+      "edges": 0,
+      "duration_ms": 283.96,
+      "rss_delta_mb": 15.14,
+      "rss_mb": 61.26
+    },
+    {
+      "name": "failure/11-secret-file",
+      "files": 3,
+      "findings": 3,
+      "hypotheses": 3,
+      "nodes": 3,
+      "edges": 2,
+      "duration_ms": 285.34,
+      "rss_delta_mb": 15.41,
+      "rss_mb": 61.36
+    }
+  ],
+  "summary": {
+    "cases": 12,
+    "total_duration_ms": 3698.59,
+    "average_duration_ms": 308.22,
+    "slowest": {
+      "name": "failure/04-dynamic-eval",
+      "files": 2,
+      "findings": 3,
+      "hypotheses": 3,
+      "nodes": 4,
+      "edges": 3,
+      "duration_ms": 357.08,
+      "rss_delta_mb": 15.6,
+      "rss_mb": 61.73
+    },
+    "peak_rss_mb": 62.05
+  },
+  "note": "Each case runs in a fresh process. Measured on this machine with the bundled WASM core; results vary with hardware and project contents."
+}

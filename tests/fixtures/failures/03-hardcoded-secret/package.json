@@ -1,0 +1,5 @@
+{
+  "name": "fixture-hardcoded-secret",
+  "version": "1.0.0",
+  "main": "src/config.js"
+}
