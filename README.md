@@ -138,9 +138,9 @@ This runs every fixture in a fresh process and writes real timings and memory me
 - `docs/security/security-model.md`
 - `docs/limitations/known-limitations.md`
 
-## Project leadership
+## Programmer
 
-Project lead and developer: **Brother Mohammad Hossam Al-Azzam**.
+المبرمج: **محمد حسام العزام (Muhammad Husam Al-Azzam)**.
 
 ## License
 

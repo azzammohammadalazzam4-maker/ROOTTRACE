@@ -6,7 +6,7 @@ members = ["core", "cli", "apps/desktop/src-tauri"]
 version = "0.1.0"
 edition = "2021"
 license = "MIT"
-authors = ["ROOTTRACE Engineering"]
+authors = ["محمد حسام العزام (Muhammad Husam Al-Azzam)"]
 
 [workspace.dependencies]
 serde = { version = "1", features = ["derive"] }
